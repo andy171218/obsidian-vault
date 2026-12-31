@@ -1,6 +1,6 @@
 
 
-```Bash
+```shell
 # windows安装
 scoop install git
 
