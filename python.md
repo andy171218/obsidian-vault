@@ -1,0 +1,14 @@
+
+- Python 是语法简洁易读、生态庞大的通用编程语言，兼顾脚本自动化、数据分析、AI 开发与后端开发
+- [[python-环境]]
+- [[python-注释]]
+- [[python-变量]]
+- [[python-数据类型]]
+- [[python-格式化输出]]
+- [[python-运算符]]
+- [[python-条件语句]]
+- [[python-循环语句]]
+- [[python-函数]]
+- [[python-模块]]
+- [[python-包]]
+- [[python-爬虫]]
